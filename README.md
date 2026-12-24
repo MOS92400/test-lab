@@ -1,5 +1,8 @@
 # Test lab
 
+[![tests](https://github.com/MOS92400/test-lab/actions/workflows/tests.yml/badge.svg)](https://github.com/MOS92400/test-lab/actions/workflows/tests.yml)
+[![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 A shipping price calculator, and the tests that hold it down. The code is the small part.
 The point of the project is the testing: how the tests are designed, whether they reach
 every line, and whether they would actually catch a bug.
@@ -47,4 +50,14 @@ the run is interrupted.
 One module, no database, no network, no interface. Those need other techniques:
 integration tests, fakes, and tests that drive the browser.
 
-MIT license.
+## About this project
+
+Part of a set of open projects covering one university subject each, listed at
+[subjects explained](https://github.com/MOS92400/subjects-explained). Field: Software testing.
+Written in plain Python with no dependencies, so it runs anywhere Python runs.
+
+**Keywords:** software testing, boundary value analysis, equivalence partitioning, decision table, mutation testing, code coverage, unit tests, quality assurance.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
